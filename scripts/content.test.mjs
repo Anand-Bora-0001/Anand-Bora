@@ -49,7 +49,7 @@ test("skills cover four distinct areas with no duplicate skills", () => {
 
 test("case studies are complete, and private work has no links", () => {
   const { caseStudies, getCaseStudy } = load("src/content/work.ts");
-  assert.equal(caseStudies.map((c) => c.slug).join(), "leapview,alloy-catalog");
+  assert.equal(caseStudies.map((c) => c.slug).join(), "alloy-catalog,leapview");
   for (const c of caseStudies) {
     for (const field of ["name", "tagline", "summary", "role", "period", "status"]) assert.ok(c[field], `${c.slug} ${field}`);
     assert.ok(c.pipeline.length >= 3 && c.contributions.length >= 3 && c.shipped.length >= 3, c.slug);

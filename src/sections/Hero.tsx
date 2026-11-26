@@ -29,8 +29,8 @@ export default function Hero() {
         </p>
         <p className="hero-lede">
           I build AI agents and the data systems they stand on. Right now that's{" "}
-          <Link to="/work/leapview">LeapView</Link>, open-source BI, and{" "}
-          <Link to="/work/alloy-catalog">Alloy Catalog</Link>, a searchable 3D catalog for CAD.
+          <Link to="/work/alloy-catalog">Alloy Catalog</Link>, a searchable 3D catalog for CAD, and{" "}
+          <Link to="/work/leapview">LeapView</Link>, open-source BI.
         </p>
         <div className="hero-actions">
           <a className="button" href="#work">

@@ -1,6 +1,6 @@
 # Anand Bora — Portfolio
 
-Full-Stack Developer at Flid AI. Live at https://anandbora.pages.dev
+Product Engineer at Flid AI. Live at https://anandbora.pages.dev
 
 React 18, TypeScript, Vite and React Three Fiber. Hosted on Cloudflare Pages; deploy with `npx wrangler pages deploy dist --project-name anandbora`.
 

@@ -1,6 +1,6 @@
 export const site = {
   name: "Anand Bora",
-  role: "Full-Stack Developer",
+  role: "Product Engineer",
   company: "Flid AI",
   companyUrl: "https://flid.ai/",
   location: "Pune, India",
@@ -9,7 +9,7 @@ export const site = {
   resume: "/Anand_Bora.pdf",
   url: "https://anandbora.pages.dev",
   tagline: "I build AI agents and the data systems they stand on.",
-  status: "Building LeapView & Alloy Catalog",
+  status: "Building Alloy Catalog & LeapView",
 };
 
 export const socials = [
@@ -34,16 +34,16 @@ export type Rich = (string | { text: string; href: string })[];
 
 export const about: Rich[] = [
   [
-    "I'm a full-stack developer at ",
+    "I'm a product engineer at ",
     { text: "Flid AI", href: "https://flid.ai/" },
     " in Pune. I work where applied AI, backend engineering, and data systems meet: how an agent gets context and uses tools, how data moves through a system, and how to make the whole thing dependable and easy to understand.",
   ],
   [
     "Today I'm building two products. ",
-    { text: "LeapView", href: "/work/leapview" },
-    " is open-source business intelligence: metrics defined in Git, explored in dashboards, APIs and AI chat, all under governed access. ",
     { text: "Alloy Catalog", href: "/work/alloy-catalog" },
-    " turns engineering CAD files into a searchable catalog of parts and assemblies, with an agent you can ask and 3D views of what you find.",
+    " turns engineering CAD files into a searchable catalog of parts and assemblies, with an agent you can ask and 3D views of what you find. ",
+    { text: "LeapView", href: "/work/leapview" },
+    " is open-source business intelligence: metrics defined in Git, explored in dashboards, APIs and AI chat, all under governed access.",
   ],
   [
     "My path started with Python automation and grew through cybersecurity, observability, MLOps, and data engineering. The variety keeps me curious, and keeps the emphasis on the problem rather than any one tool.",
@@ -59,7 +59,7 @@ export const stats = [
 ];
 
 export const facts = [
-  { label: "Role", value: "Full-Stack Developer, Flid AI" },
+  { label: "Role", value: "Product Engineer, Flid AI" },
   { label: "Based in", value: "Pune, India" },
   { label: "Education", value: "B.E. Computer Eng. · CGPA 8.55" },
   { label: "Core stack", value: "Go · Rust · DuckDB · Python · TypeScript" },

@@ -18,7 +18,7 @@ import { prefersReducedMotion, useDocumentTitle, useReveal } from "@/lib/hooks";
 const HeroScene = lazy(() => import("@/components/three/HeroScene"));
 
 export default function Home() {
-  useDocumentTitle("Anand Bora — Full-Stack Developer at Flid AI");
+  useDocumentTitle("Anand Bora — Product Engineer at Flid AI");
   useReveal("home");
   const { hash } = useLocation();
   useEffect(() => {

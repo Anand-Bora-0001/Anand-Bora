@@ -282,7 +282,7 @@ function buildCity(gl: WebGLRenderer) {
       const dz = l.z - projectSpot.z;
       board({ lines: [featuredProjects[i].title], w: 4.6, h: 1.25, on: l, face: [l.x + dx * 10, l.z + dz * 10], stop: 4, tone: i });
     });
-  board({ lines: ["Anand Bora", "Full-stack · Pune"], w: 9, h: 3, on: roofNear(lots, -30, -62, 12), face: [2, -6], stop: 1, tone: "accent" });
+  board({ lines: ["Anand Bora", "Product Engineer"], w: 9, h: 3, on: roofNear(lots, -30, -62, 12), face: [2, -6], stop: 1, tone: "accent" });
 
   const box = keep(new BoxGeometry(1, 1, 1));
   box.translate(0, 0.5, 0);
